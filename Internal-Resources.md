@@ -2,5 +2,6 @@
 This is a directory of the resources we've created, so all member of the team can have access. If you can't access a resource, contact the team member listed with it.
 
 Stuff to put in the table soon:
-[Project roadmap](https://drive.google.com/file/d/1cOEJezCnK7DtR5Mm3ZkeMYdwr0azyCfy/view), Rankazze
+[Project roadmap](https://drive.google.com/file/d/1cOEJezCnK7DtR5Mm3ZkeMYdwr0azyCfy/view), Rankazze;
+
 [Smileapp landing page](http://smileapp.ivan-alpha.xyz/) 
