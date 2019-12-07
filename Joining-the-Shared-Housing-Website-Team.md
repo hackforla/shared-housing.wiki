@@ -19,7 +19,7 @@ If you have not read the [Guide for New Volunteers](https://github.com/hackforla
 
 Click the link that applies to you to find a sequence of immediate action steps:
 
-[Web Developer](https://github.com/hackforla/website/wiki/Web-Developer)
+[Web Developer](https://github.com/hackforla/shared-housing/wiki/Web-Developer)
 
 [UI/UX Designer](https://github.com/hackforla/website/wiki/UI-UX-Designer)
 
