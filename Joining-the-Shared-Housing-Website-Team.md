@@ -1,16 +1,16 @@
 ### Introduction
 
-Welcome to the Hack for LA website development team! This guide will help get you up to speed on what you need to know to get started as a project team member.  
+Welcome to the Hack for LA Shared Housing team! This guide will help get you up to speed on what you need to know to get started as a project team member.  
 
 ***
 
 ### Let's go!
 If you have not read the [Guide for New Volunteers](https://github.com/hackforla/getting-started), start there.  
-1. Join the [#hfla-site](https://hackforla.slack.com/archives/C4UM52W93) slack channel and introduce yourself.
-2. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/11u71eT-rZTKvVP8Yj_1rKxf2V45GCaFz4AXA7tS_asM/edit?usp=sharing). 
+1. Join the [#shared-housing-lafh](https://hackforla.slack.com/archives/CJK3UAX0D) slack channel and introduce yourself. There's also [#shared-housing-dev](https://hackforla.slack.com/archives/CLRQ8DRHA) for developers.
+2. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1Z591jHAHab93qlaTsPhTqiC0AcA8ezhU8Zqo91GhIcg/edit?usp=sharing). 
 3. Let the PM know that you have added your info.
-4. Read [Introduction to the Project](https://github.com/hackforla/website/wiki/Introduction-to-the-Project).
-5. Review [INSERT SLIDE DECK or VIDEO THAT SHOWS HOW WE USE THE PROJECT BOARDS IN GITHUB TO MANAGE WORKFLOW].
+4. (CF to Create) Read [Introduction to the Project](https://github.com/hackforla/shared-housing/wiki/Introduction-to-the-Project).
+5. (BW to add later) Review [INSERT SLIDE DECK or VIDEO THAT SHOWS HOW WE USE THE PROJECT BOARDS IN GITHUB TO MANAGE WORKFLOW].
 
 ***
 
