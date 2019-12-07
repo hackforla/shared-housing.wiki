@@ -1,0 +1,1 @@
+Here's an example from the Hack for LA Website team's Developer [onboarding](https://github.com/hackforla/website/wiki/Web-Developer).
