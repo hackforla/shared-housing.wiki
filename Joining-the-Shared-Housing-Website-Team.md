@@ -21,12 +21,12 @@ Click the link that applies to you to find a sequence of immediate action steps:
 
 [Web Developer](https://github.com/hackforla/shared-housing/wiki/Web-Developer)
 
-[UI/UX Designer](https://github.com/hackforla/website/wiki/UI-UX-Designer)
+[UI/UX Designer](https://github.com/hackforla/shared-housing/wiki/UI-UX-Designer)
 
-[Data Scientist](https://github.com/hackforla/website/wiki/Data-Scientist)
+[Data Scientist](https://github.com/hackforla/shared-housing/wiki/Data-Scientist)
 
-[Copywriter](https://github.com/hackforla/website/wiki/Copywriter)
+[Copywriter](https://github.com/hackforla/shared-housing/wiki/Copywriter)
 
-[Project Manager](https://github.com/hackforla/website/wiki/Project-Manager)
+[Project Manager](https://github.com/hackforla/shared-housing/wiki/Project-Manager)
 
-[Other Volunteer](https://github.com/hackforla/website/wiki/Other-Volunteer)
+[Other Volunteer](https://github.com/hackforla/shared-housing/wiki/Other-Volunteer)
