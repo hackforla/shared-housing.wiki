@@ -6,7 +6,7 @@ Homelessness in LA County affects over 40,000-60,000 people each year, 75% of wh
 
 ![Homelessness in LA County](https://drive.google.com/drive/u/1/folders/1Bfwmno49CDphQLhlk-jVomQwKNFQN7je)
 
-![some text here](https://github.com/hackforla/getting-started/assets-for-project-wikis/shared-housing/Quick-Facts-LA-Homelessness.PNG = 500x332)
+![some text here](https://github.com/hackforla/getting-started/assets-for-project-wikis/shared-housing/Quick-Facts-LA-Homelessness.PNG)
 
 Hack for LA's Shared Housing project aims to match tenants both to each other and to suitable housing, to create safe, stable home environments. If you're a local tech professional interested in helping people experiencing homelessness, we'd love to hear from you. Please see [Joining the Shared Housing Team](https://github.com/hackforla/shared-housing/wiki/Joining-the-Shared-Housing-Team) to learn more.
 
