@@ -1,1 +1,1 @@
-Please see the HfLA website's Data Scientist [page](https://github.com/hackforla/website/wiki/Data-Scientist)
+Here's an example from the HfLA website's Data Scientist onboarding [page](https://github.com/hackforla/website/wiki/Data-Scientist)
