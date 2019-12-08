@@ -8,7 +8,7 @@ Homelessness in LA County affects over 40,000-60,000 people each year, 75% of wh
 
 One way to provide housing to more people is to match tenants together with properties that are able to house multiple people. This Shared Housing solution houses more people without building new units, and usually at a lower per-person cost than if each tenant lived in a separate unit. 
 
-[insert image here]
+**[insert image here]**
 
 Hack for LA's Shared Housing project aims to match tenants both to each other and to suitable housing, to create safe, stable home environments. If you're a local tech professional interested in helping people experiencing homelessness, we'd love to hear from you. Please see [Joining the Shared Housing Team](https://github.com/hackforla/shared-housing/wiki/Joining-the-Shared-Housing-Team) to learn more.
 
