@@ -8,3 +8,5 @@ Stuff to put in the table soon:
 [Smileapp landing page](http://smileapp.ivan-alpha.xyz/), NA;
 
 [Miro Board](https://miro.com/app/board/o9J_kwn5ndk=/), Awadethomas;
+
+[HfLA Document Templates](https://drive.google.com/drive/u/0/folders/1WchXF8whHAySPWy6p-gIJA_77mCoOS2K?ths=true), NA;
