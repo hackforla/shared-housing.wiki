@@ -1,0 +1,1 @@
+Here's an example from the HfLA Website team's Copywriter onboarding [page](https://github.com/hackforla/website/wiki/Copywriter).
