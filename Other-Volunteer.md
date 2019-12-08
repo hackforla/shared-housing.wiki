@@ -1,0 +1,1 @@
+Here's an example from the HfLA website teeam's onboarding [page](https://github.com/hackforla/website/wiki/Other-Volunteer).
