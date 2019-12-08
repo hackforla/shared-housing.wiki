@@ -8,5 +8,5 @@
   - St. Josephs (SPA 4, 5, 6 & 7) 
 
 
-![test](assets-for-project-wikis/shared-housing/Quick Facts LA Homelessness.PNG)
+![test](http://github.com/hackforla/getting-started/assets-for-project-wikis/shared-housing/Quick Facts LA Homelessness.PNG)
 
