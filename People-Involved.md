@@ -8,5 +8,5 @@
   - St. Josephs (SPA 4, 5, 6 & 7) 
 
 
-![test](https://www.hackforla.org/assets/images/sponsors/logo-sip-and-sonder.png)
+![test](assets-for-project-wikis/shared-housing/Quick Facts LA Homelessness.PNG)
 
