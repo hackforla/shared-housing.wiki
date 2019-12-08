@@ -1,0 +1,1 @@
+Here's an example from the HfLA website's onboarding [page](https://github.com/hackforla/website/wiki/UI-UX-Designer).
