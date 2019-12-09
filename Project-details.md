@@ -2,7 +2,7 @@ Welcome to the Shared Housing Project at Hack for LA!
 
 This project is developing a tool to help homeless service providers match roommates to create stable shared housing environments. We're working with our partner LA Family Housing, and in conversations with many of the other agencies and nonprofits in LA county, such as the Housing Initiative of LA County, United Way, Safe Place for Youth (SPY), and St. Joseph's Center. 
 
-Homelessness in LA County affects over 40,000-60,000 people each year, 75% of whom are unsheltered. While programs exist to help  people find housing, the number of available beds and units is far outpaced by the growing number of people needing assistance. 
+Homelessness in LA County affects 40,000-60,000 people each year, 75% of whom are unsheltered. While programs exist to help  people find housing, the number of available beds and units is far outpaced by the growing number of people needing assistance. 
 
 <img src="https://github.com/hackforla/getting-started/blob/master/assets-for-project-wikis/shared-housing/Quick-Facts-LA-Homelessness.PNG" alt="LA Homelessness has grown 12% in the last year.  40,000 LA residents do not have homes.  75% of those people, are also unsheltered." width="400"/>
 
