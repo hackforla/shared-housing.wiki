@@ -11,4 +11,4 @@ Stuff to put in the table soon:
 
 [HfLA Document Templates](https://drive.google.com/drive/u/0/folders/1WchXF8whHAySPWy6p-gIJA_77mCoOS2K?ths=true), NA;
 
-[Shared Google drive](https://drive.google.com/open?id=1sZFAf9_7fw7AiKo7rWjB7s6SwcALPeJt), NA
+[Shared Housing Google drive](https://drive.google.com/open?id=1sZFAf9_7fw7AiKo7rWjB7s6SwcALPeJt), NA
