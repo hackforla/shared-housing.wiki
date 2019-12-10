@@ -1,5 +1,3 @@
-# Making a Pull Request
-
 Before making a pull request, make sure you followed the instructions in the [README](https://github.com/hackforla/shared-housing/blob/master/README.md) to get your local development environment ready. 
 
 1. From this point, your workflow will roughly be as follows:
