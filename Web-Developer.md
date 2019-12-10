@@ -4,7 +4,7 @@ To get started on contributing to this project, please begin with the following:
 
 2. Take a look at the [Frontend or Backend Kanban Boards](https://github.com/hackforla/shared-housing/projects) to see which issues you'd like to take on. Also talk to your PM if you have any questions about the issues.
 
-3. Comment on the issue that you would like to take on an issue so you can be assigned to it. 
+3. Comment on the issue that you would like to tackle so you can be assigned to it. 
 
 4. Follow the instructions to [Making a Pull Request](https://github.com/hackforla/shared-housing/wiki/Making-a-Pull-Request).
 
