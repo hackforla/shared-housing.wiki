@@ -2,7 +2,9 @@ To get started, please begin with the following:
 
 1. Read the development [ReadMe](https://github.com/hackforla/shared-housing/blob/master/README.md) and set up your development environment.
 
--
+
+***
+
 
 Here's an example from the Hack for LA Website team's Developer [onboarding](https://github.com/hackforla/website/wiki/Web-Developer).
 
