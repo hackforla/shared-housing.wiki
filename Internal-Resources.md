@@ -3,7 +3,7 @@ This is a directory of the resources we've created, so all member of the team ca
 
 [Project roadmap](https://drive.google.com/file/d/1cOEJezCnK7DtR5Mm3ZkeMYdwr0azyCfy/view), Rankazze;
 
-[Smileapp landing page](http://smileapp.ivan-alpha.xyz/), NA;
+[Smileapp team page](http://smileapp.ivan-alpha.xyz/), NA;
 
 [Miro Board](https://miro.com/app/board/o9J_kwn5ndk=/), Awadethomas;
 
