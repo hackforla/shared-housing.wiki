@@ -12,6 +12,8 @@ This is an iteration 0 web page match using basic HTML and javascript.  The purp
 
 [Training guides - Templates - Instructions](https://drive.google.com/drive/folders/1P2w2r-gw_wt-NYE-F9ROoX7xC7IObqm-?usp=sharing), Carolanne
 
+[User story examples for match score](https://github.com/hackforla/shared-housing/blob/master/docs/tutorials/user-story-examples-for-match-score.md)l, Joel
+
 [HfLA Document Templates](https://drive.google.com/drive/u/0/folders/1WchXF8whHAySPWy6p-gIJA_77mCoOS2K?ths=true), Bonnie
 
 [Shared Housing Google drive](https://drive.google.com/open?id=1sZFAf9_7fw7AiKo7rWjB7s6SwcALPeJt), Carolanne
