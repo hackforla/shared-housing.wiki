@@ -3,7 +3,7 @@ This is a directory of the frequently used resources we've created, so all membe
 
 [Demo of OptaPlanner](https://github.com/joelparkerhenderson/demo_optaplanner), Joel Parker Henderson
 
-[match demo](http://www.nonprofitnetworks.com/match/demo) & matching explainer spreadsheet 
+[match demo](http://www.nonprofitnetworks.com/match/demo) & [matching explainer spreadsheet](https://docs.google.com/spreadsheets/d/1iuwKnoOM3SMtVCgtuhqtrJ3qNXxrLYr833FIJOOYIaU/edit?usp=sharing) 
 This is an iteration 0 web page match using basic HTML and javascript.  The purpose of this demo is to be a spring board for discussing groupings, Joel & Bonnie
 
 [Project roadmap](https://drive.google.com/file/d/1cOEJezCnK7DtR5Mm3ZkeMYdwr0azyCfy/view), Dean Church
