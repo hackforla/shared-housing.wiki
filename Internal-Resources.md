@@ -3,6 +3,9 @@ This is a directory of the frequently used resources we've created, so all membe
 
 [Demo of OptaPlanner](https://github.com/joelparkerhenderson/demo_optaplanner), Joel Parker Henderson
 
+[match demo](http://www.nonprofitnetworks.com/match/demo), Joel & Bonnie
+This is an iteration 0 web page match using basic HTML and javascript.  The purpose of this demo is to validate the grouping concept.
+
 [Project roadmap](https://drive.google.com/file/d/1cOEJezCnK7DtR5Mm3ZkeMYdwr0azyCfy/view), Dean Church
 
 [Miro Board](https://miro.com/app/board/o9J_kwn5ndk=/), Aaron Thomas
