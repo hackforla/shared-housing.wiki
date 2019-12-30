@@ -1,5 +1,5 @@
 # Created by the Shared Housing Team
-This is a directory of the resources we've created, so all member of the team can have easy access. If you can't access a resource, contact the team member listed with it on our slack channel, or email the portfolio owner bonnie at hackforla.org
+This is a directory of the frequently used resources we've created, so all member of the team can have easy access. If you can't access a resource, contact the team member listed with it on our slack channel, or email the portfolio owner bonnie at hackforla.org
 
 [Project roadmap](https://drive.google.com/file/d/1cOEJezCnK7DtR5Mm3ZkeMYdwr0azyCfy/view), Dean Church
 
