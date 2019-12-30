@@ -9,7 +9,7 @@ Welcome to the Shared Housing Project! This project is developing a tool to help
 ## 1. [More details about our Project](https://github.com/hackforla/shared-housing/wiki/Project-details)
 ## 2. [Joining the Shared Housing Team](https://github.com/hackforla/shared-housing/wiki/Joining-the-Shared-Housing-Team)
 ## 3. Useful Documents
- - [Project Glossary](https://docs.google.com/document/d/1qAviClFoe8cvsx7jNSsCOk3CnufLjqv72ZWKXFo_VeM/edit?usp=sharing)
+ - [Project Glossary](https://docs.google.com/document/d/1kESJ__QMbcbvFDef1EwKOTLUXVBvh-VWkLiOeHL9_p4/edit?usp=sharing)
  - [Internal Resources](https://github.com/hackforla/shared-housing/wiki/Internal-Resources)-- Created by the Shared Housing team
  - [External Resources](https://github.com/hackforla/shared-housing/wiki/External-Resources)-- External resources potentially useful to the team
 ## 4. [People Involved in the Shared Housing Initiative](https://github.com/hackforla/shared-housing/wiki/People-Involved)
