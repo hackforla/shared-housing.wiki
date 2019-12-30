@@ -1,4 +1,9 @@
-Welcome to the Shared Housing Project at Hack for LA! 
+***
+[See our Lightning presentation about the project](https://docs.google.com/presentation/d/1f-gHGtcvIFFuQMWS_tsEiM7yLU32E1ui-kMRAJGFggQ/edit?usp=sharing)
+
+***
+
+## Welcome to the Shared Housing Project at Hack for LA! 
 
 This project is developing a tool to help homeless service providers match roommates to create stable shared housing environments. We're working with our partner LA Family Housing, and in conversations with many of the other agencies and nonprofits in LA county, such as the Housing Initiative of LA County, United Way, Safe Place for Youth (SPY), and St. Joseph's Center. 
 
